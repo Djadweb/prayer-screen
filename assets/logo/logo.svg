@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>  <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="260" y1="760" x2="700" y2="300">
+      <stop offset="0" stop-color="#F6D68E"/>
+      <stop offset="0.55" stop-color="#E8B45A"/>
+      <stop offset="1" stop-color="#C08A3E"/>
+  </linearGradient>
+  </defs>
+  <g transform="translate(0 0) scale(1.0)">
+    <mask id="crescent" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <circle cx="430" cy="555" r="300" fill="#fff"/>
+      <circle cx="565" cy="425" r="318" fill="#000"/>
+    </mask>
+    <rect width="1024" height="1024" fill="url(#gold)" mask="url(#crescent)"/>
+    <polygon points="706.00,204.00 722.07,257.20 771.05,230.95 744.80,279.93 798.00,296.00 744.80,312.07 771.05,361.05 722.07,334.80 706.00,388.00 689.93,334.80 640.95,361.05 667.20,312.07 614.00,296.00 667.20,279.93 640.95,230.95 689.93,257.20" fill="url(#gold)"/>
+  </g>
+</svg>

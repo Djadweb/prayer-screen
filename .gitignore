@@ -1,0 +1,12 @@
+# Build output
+.build/
+build/
+*.dmg
+
+# Generated icon intermediates
+assets/AppIcon.iconset/
+
+# Local tooling
+.vercel/
+site/.vercel/
+.DS_Store
