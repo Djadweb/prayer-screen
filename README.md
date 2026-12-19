@@ -52,7 +52,7 @@ analytics, and no tracking of any kind.
 ## Install
 
 1. **Download** [PrayerScreen-1.0.0.dmg](https://github.com/Djadweb/prayer-screen/releases/download/v1.0.0/PrayerScreen-1.0.0.dmg) from the Releases page
-   (or from the [landing page](https://prayer-screen-djadwebs-projects.vercel.app)).
+   (or from the [landing page](https://prayer-screen-five.vercel.app)).
 2. **Open the DMG** and drag **PrayerScreen** into **Applications**.
 3. **First launch:** the app is ad-hoc signed, so macOS may refuse the first double-click.
    Right-click the app → **Open**, or go to **System Settings → Privacy & Security → Open Anyway**.
